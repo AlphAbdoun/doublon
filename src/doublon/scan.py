@@ -67,7 +67,7 @@ def analyse(path: Path) -> Photo:
         return Photo(
             path=path,
             size=stat.st_size,
-            mtime=stat.st_mtime,
+            mtime=stat.st_mtime_ns / 1e9,
             width=width,
             height=height,
             digest=file_digest(path),
