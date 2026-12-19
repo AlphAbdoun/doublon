@@ -148,7 +148,7 @@ class PhotoCard(QFrame):
         details = QLabel(f"{photo.width} × {photo.height} · {human_size(photo.size)} · {taken}")
         details.setProperty("class", "muted")
         layout.addWidget(details)
-        folder = QLabel(self.fontMetrics().elidedText(str(photo.path.parent), Qt.TextElideMode.ElideLeft, 236))
+        folder = QLabel(self.fontMetrics().elidedText(str(photo.path.parent), Qt.TextElideMode.ElideLeft, 228))
         folder.setProperty("class", "muted")
         folder.setToolTip(str(photo.path))
         layout.addWidget(folder)
