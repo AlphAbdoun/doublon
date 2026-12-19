@@ -29,8 +29,11 @@ testpaths = ["tests"]
 pythonpath = ["src", "tests"]
 
 [tool.ruff]
-line-length = 110
+line-length = 120
 target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["doublon", "conftest"]

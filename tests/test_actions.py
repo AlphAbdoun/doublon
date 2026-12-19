@@ -4,13 +4,12 @@ import csv
 import io
 from pathlib import Path
 
+from conftest import scene
 from doublon import actions
 from doublon.actions import free_destination, human_size, move_to_folder, move_to_trash, write_report
 from doublon.cli import main
 from doublon.grouping import Group
 from doublon.photo import Photo
-
-from conftest import scene
 
 
 def test_free_destination_never_overwrites(tmp_path):
